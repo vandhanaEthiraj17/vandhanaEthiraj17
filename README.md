@@ -72,7 +72,7 @@ Responsive personal portfolio built using HTML, CSS, and JavaScript.
 ## 📫 Connect With Me
 
 * LinkedIn: https://linkedin.com/in/vandhana-ethiraj-b936742a3
-* Email: [rockyvandhana17@gmail.com](mailto:rockyvandhana17@gmail.com)
+* Email: [vandhanaethirajreddygmail.com](mailto:vandhanaethirajreddy@gmail.com)
 
 ---
 
